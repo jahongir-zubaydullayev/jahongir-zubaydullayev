@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Jahongir Zubaydullayev 👋
 
-<!--
-**jahongir-zubaydullayev/jahongir-zubaydullayev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Pentester | Red Teamer | C • C++ • Python • SQL**
 
-Here are some ideas to get you started:
+I'm a cybersecurity student at **HAAD** with hands-on penetration testing experience. I focus on offensive security — finding vulnerabilities, thinking like an attacker, and helping organizations strengthen their defenses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛡️ About Me
+- 🎓 Studying at **HAAD**
+- 🎯 Focused on **Penetration Testing, Red Teaming & Offensive Security**
+- 💻 Languages: **C, C++, Python, SQL**
+- 🌍 Based in **Tashkent, Uzbekistan**
+- 🧠 Always learning: labs, CTFs and new attack techniques
+
+## 🧰 Skills
+`Penetration Testing` • `Red Teaming` • `Offensive Security` • `C` • `C++` • `Python` • `SQL`
+
+## 📫 Connect with me
+- 💼 LinkedIn: [linkedin.com/in/jahongir-zubaydullayev](https://www.linkedin.com/in/jahongir-zubaydullayev)
+- 🐙 GitHub: [github.com/jahongir-zubaydullayev](https://github.com/jahongir-zubaydullayev)
+
+---
+
+⭐ *"To defend a system, you must first learn how to break it."*
