@@ -18,6 +18,7 @@ I'm a cybersecurity student at **HAAD** with hands-on penetration testing experi
 
 ## 📫 Connect with me
 - 💼 LinkedIn: [linkedin.com/in/jahongir-zubaydullayev](https://www.linkedin.com/in/jahongir-zubaydullayev)
+- ✈️ Telegram: [@zubaydulloyevv](https://t.me/zubaydulloyevv)
 - 🐙 GitHub: [github.com/jahongir-zubaydullayev](https://github.com/jahongir-zubaydullayev)
 
 ---
